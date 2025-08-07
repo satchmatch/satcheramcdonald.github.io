@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satchera McDonald - Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-brand">
+          <h1>Satchera McDonald</h1>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Satchera McDonald</h1>
+            <p class="hero-subtitle">
+              Quality Assurance Engineer & Scrum Master
+            </p>
+            <p class="hero-description">
+              Passionate about software testing, full-stack development, and
+              project coordination
+            </p>
+            <div class="hero-buttons">
+              <a href="#contact" class="btn btn-primary">Get In Touch</a>
+              <a href="#projects" class="btn btn-secondary">View My Work</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <div class="about-content">
+            <p>
+              I'm a Quality Assurance Engineer and Scrum Master with extensive
+              experience in full-stack development, software testing, and
+              project coordination. I'm passionate about ensuring software
+              quality while facilitating efficient development processes through
+              Agile methodologies.
+            </p>
+            <p>
+              My technical expertise spans across modern web technologies,
+              automated testing frameworks, and CI/CD pipelines. I excel at
+              bridging the gap between development teams and stakeholders,
+              ensuring projects are delivered on time with exceptional quality.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-category">
+              <h3>Programming Languages</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">SQL</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Frameworks & Libraries</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Vue.js (Vue 3)</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Express.js</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Testing & Tools</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Playwright</span>
+                <span class="skill-tag">Cypress</span>
+                <span class="skill-tag">Jest</span>
+                <span class="skill-tag">GitHub Actions</span>
+                <span class="skill-tag">Jenkins</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Cloud & Platforms</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Azure App Services</span>
+                <span class="skill-tag">Azure SQL</span>
+                <span class="skill-tag">Segment</span>
+                <span class="skill-tag">Salesforce</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Project Management</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Agile/Scrum Facilitation</span>
+                <span class="skill-tag">CI/CD Pipelines</span>
+                <span class="skill-tag">Manual Testing</span>
+                <span class="skill-tag">Automated Testing</span>
+                <span class="skill-tag">API Testing (REST/FHIR)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-header">
+                <h3>ToxMD</h3>
+                <span class="project-role">Lead Developer & QA</span>
+              </div>
+              <p class="project-description">
+                Full-stack toxicology screening application with custom
+                authentication, role-based access control, and seamless
+                integration with eClinicalWorks via FHIR API. Built with modern
+                web technologies and comprehensive testing strategies.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Vue.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">FHIR API</span>
+                <span class="tech-tag">Authentication</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i>
+                  View Code
+                </a>
+                <a
+                  href="https://app.toxicologymd.com"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <h3>Project Two</h3>
+                <span class="project-role">Full-Stack Developer</span>
+              </div>
+              <p class="project-description">
+                Placeholder for your next amazing project. This could be a
+                testing framework, automation tool, or another full-stack
+                application showcasing your technical skills.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Playwright</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i>
+                  View Code
+                </a>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-header">
+                <h3>Project Three</h3>
+                <span class="project-role">QA Engineer</span>
+              </div>
+              <p class="project-description">
+                Another placeholder project showcasing your expertise in quality
+                assurance, automated testing, or DevOps practices. Perfect space
+                for your testing automation frameworks.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Cypress</span>
+                <span class="tech-tag">Jenkins</span>
+                <span class="tech-tag">Azure</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <i class="fab fa-github"></i>
+                  View Code
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume Section -->
+      <section id="resume" class="resume">
+        <div class="container">
+          <h2 class="section-title">Resume & Certifications</h2>
+          <div class="resume-content">
+            <div class="resume-download">
+              <a
+                href="assets/Satchera_McDonald_Resume.pdf"
+                class="btn btn-primary"
+                download
+              >
+                <i class="fas fa-download"></i>
+                Download Resume
+              </a>
+            </div>
+            <div class="certifications">
+              <h3>Certifications</h3>
+              <ul class="cert-list">
+                <li>
+                  <i class="fas fa-certificate"></i>
+                  Salesforce Certified AI Associate
+                </li>
+                <li>
+                  <i class="fas fa-certificate"></i>
+                  Professional Scrum Master I
+                </li>
+                <li>
+                  <i class="fas fa-certificate"></i>
+                  AT*SQA Test Automation Micro-Credential
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Let's Connect</h3>
+              <p>
+                I'm always interested in new opportunities and collaborations.
+                Feel free to reach out!
+              </p>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <i class="fas fa-envelope"></i>
+                  <a href="mailto:satchmatch@gmail.com">satchmatch@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Houston, TX</span>
+                </div>
+              </div>
+            </div>
+            <form class="contact-form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+          <p class="copyright">
+            &copy; 2025 Satchera McDonald. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
